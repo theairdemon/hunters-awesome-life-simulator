@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://mvyooxi1wqav"]
+
+[ext_resource type="PackedScene" uid="uid://c520h4nrbrjrg" path="res://scenes/player.tscn" id="1_6pknm"]
+[ext_resource type="PackedScene" uid="uid://hcgyymdwpd0y" path="res://assets/City Kit - Commercial/building-a.fbx" id="2_aun1i"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bg1sy"]
+albedo_color = Color(0.38039216, 0.79607844, 0.54509807, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6pknm"]
+material = SubResource("StandardMaterial3D_bg1sy")
+size = Vector3(100, 0.1, 100)
+
+[node name="Halsburg" type="Node3D" unique_id=1448103536]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=474035121]
+mesh = SubResource("BoxMesh_6pknm")
+
+[node name="Player" parent="." unique_id=2015201064 instance=ExtResource("1_6pknm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9430641, -1.3836033)
+
+[node name="building-a" parent="." unique_id=1009697407 instance=ExtResource("2_aun1i")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0.0725708, 0, 7.6202984)
